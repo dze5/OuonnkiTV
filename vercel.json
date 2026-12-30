@@ -3,7 +3,7 @@
   "installCommand": "pnpm install",
   "framework": "vite",
   "git": {
-    "deploymentEnabled": false
+    "deploymentEnabled": true
   },
   "rewrites": [
     {
